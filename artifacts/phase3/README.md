@@ -24,15 +24,15 @@
 
 ## Simbly를 참고한 화면 설계
 
-[분석한 저장소 시점](https://github.com/zohijin-k/Simbly/tree/837973a8a02ad0784118f6ceb80f6be6ec3123d7)의 다섯 파일을 대조했다.
+[분석한 저장소 시점](https://github.com/ijinzoh/Simbly/tree/837973a8a02ad0784118f6ceb80f6be6ec3123d7)의 다섯 파일을 대조했다.
 
 |자료|SpeakUp 적용|
 |---|---|
-|[디자인 시스템](https://github.com/zohijin-k/Simbly/blob/837973a8a02ad0784118f6ceb80f6be6ec3123d7/docs/service/DESIGN_SYSTEM_DEMO_1.md)|작업을 먼저, 세부 근거는 탭과 펼침 영역에 배치했다. 기존 SpeakUp의 S와 먹색 계열을 유지했다.|
-|[개편 보고서](https://github.com/zohijin-k/Simbly/blob/837973a8a02ad0784118f6ceb80f6be6ec3123d7/docs/service/DESIGN_REFACTOR_REPORT.md)|기능 보존과 테마 검사를 분리하고 실제 뷰포트와 전체 페이지를 각각 캡처했다.|
-|[layout.css](https://github.com/zohijin-k/Simbly/blob/837973a8a02ad0784118f6ceb80f6be6ec3123d7/web/css/layout.css)|정렬된 헤더와 가변 작업 열, 공통 간격을 적용했다. 높이는 100dvh와 minmax 트랙으로 배분했다.|
-|[experience-layout.js](https://github.com/zohijin-k/Simbly/blob/837973a8a02ad0784118f6ceb80f6be6ec3123d7/web/views/experience-layout.js)|작업과 설정, 제어부를 분리했다. 모바일에서 세션과 Agent는 서랍으로 전환한다. 리포트의 목표 목록은 같은 DOM을 이동하며 재생·저장·재연습은 화면에 남는다.|
-|[layout.spec.mjs](https://github.com/zohijin-k/Simbly/blob/837973a8a02ad0784118f6ceb80f6be6ec3123d7/tests/e2e/layout.spec.mjs)|라우트별 크기와 오류, 모달 닫기 검사를 여섯 해상도와 양쪽 테마로 확장했다.|
+|[디자인 시스템](https://github.com/ijinzoh/Simbly/blob/837973a8a02ad0784118f6ceb80f6be6ec3123d7/docs/service/DESIGN_SYSTEM_DEMO_1.md)|작업을 먼저, 세부 근거는 탭과 펼침 영역에 배치했다. 기존 SpeakUp의 S와 먹색 계열을 유지했다.|
+|[개편 보고서](https://github.com/ijinzoh/Simbly/blob/837973a8a02ad0784118f6ceb80f6be6ec3123d7/docs/service/DESIGN_REFACTOR_REPORT.md)|기능 보존과 테마 검사를 분리하고 실제 뷰포트와 전체 페이지를 각각 캡처했다.|
+|[layout.css](https://github.com/ijinzoh/Simbly/blob/837973a8a02ad0784118f6ceb80f6be6ec3123d7/web/css/layout.css)|정렬된 헤더와 가변 작업 열, 공통 간격을 적용했다. 높이는 100dvh와 minmax 트랙으로 배분했다.|
+|[experience-layout.js](https://github.com/ijinzoh/Simbly/blob/837973a8a02ad0784118f6ceb80f6be6ec3123d7/web/views/experience-layout.js)|작업과 설정, 제어부를 분리했다. 모바일에서 세션과 Agent는 서랍으로 전환한다. 리포트의 목표 목록은 같은 DOM을 이동하며 재생·저장·재연습은 화면에 남는다.|
+|[layout.spec.mjs](https://github.com/ijinzoh/Simbly/blob/837973a8a02ad0784118f6ceb80f6be6ec3123d7/tests/e2e/layout.spec.mjs)|라우트별 크기와 오류, 모달 닫기 검사를 여섯 해상도와 양쪽 테마로 확장했다.|
 
 ## 화면 비교
 
