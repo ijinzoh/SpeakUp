@@ -4,7 +4,7 @@
 
 [실행 화면](#실행-화면) · [로컬 실행](#로컬-실행) · [시스템 구조](#시스템-구조) · [검증 결과](#검증-결과) · **[사람 검증표](docs/HUMAN_VERIFICATION.md)**
 
-SpeakUp은 2026 전북대학교 SW경진대회 동상 수상작으로 시작한 팀 프로젝트입니다. [경진대회 버전](https://github.com/zohijin-k/SpeakUp/tree/contest)의 면접·발표 코칭에 자유 말하기, 토익스피킹, 오픽과 답변 비교 기능을 더했습니다. 기본 설정에서는 음성 인식과 AI 코칭을 내 컴퓨터에서 실행하며 유료 API 키가 필요 없습니다.
+SpeakUp은 2026 전북대학교 SW경진대회 동상 수상작으로 시작한 팀 프로젝트입니다. [경진대회 버전](https://github.com/ijinzoh/SpeakUp/tree/contest)의 면접·발표 코칭에 자유 말하기, 토익스피킹, 오픽과 답변 비교 기능을 더했습니다. 기본 설정에서는 음성 인식과 AI 코칭을 내 컴퓨터에서 실행하며 유료 API 키가 필요 없습니다.
 
 ## 실행 화면
 
@@ -50,7 +50,7 @@ SpeakUp은 2026 전북대학교 SW경진대회 동상 수상작으로 시작한 
 macOS 또는 Linux의 Bash 환경에서 Node.js 22.12 이상, Python 3.11, FFmpeg, Docker와 Compose, [Ollama](https://ollama.com)가 필요합니다. Docker와 Ollama를 먼저 실행하세요. 최초 설치와 모델 다운로드에는 인터넷 연결이 필요합니다.
 
 ```bash
-git clone https://github.com/zohijin-k/SpeakUp.git
+git clone https://github.com/ijinzoh/SpeakUp.git
 cd SpeakUp
 (cd apps/web && npm ci)
 
@@ -138,7 +138,7 @@ flowchart LR
 
 저장소 루트에서 `python3 artifacts/phase5.1/tests/current_results.py`로 기존 결과를 다시 집계합니다. 음성에서 불일치한 문항은 t06·t15·t16·t20·o21이며, 문법 오류는 4건을 놓쳤고 오탐은 없었습니다. 같은 표본을 사용한 회귀 평가입니다. 12월 19일 기록과의 차이를 새 교정 규칙의 성능 향상으로 해석할 수 없습니다.
 
-[실행 스크립트](artifacts/phase5.1/tests/run.py)의 기본 설정은 Whisper base, CPU int8입니다. [검토한 코드](https://github.com/zohijin-k/SpeakUp/commit/9001adaf0bc3f35702c00755f89a021e58186790)와 별도로 당시 실행 파일의 커밋, 문항별 보조 모델과 재시도 횟수는 원본에 남아 있지 않습니다. 표의 state는 전사 검토 결과, status는 과제 판정입니다. 원본 로그가 있으면 `python3 artifacts/phase5.1/tests/score.py final current`로 음원 지문과 질문을 대조한 뒤 집계 명령에 `artifacts/phase5.1/evidence`를 인자로 추가해 표를 다시 생성합니다.
+[실행 스크립트](artifacts/phase5.1/tests/run.py)의 기본 설정은 Whisper base, CPU int8입니다. [검토한 코드](https://github.com/ijinzoh/SpeakUp/commit/9001adaf0bc3f35702c00755f89a021e58186790)와 별도로 당시 실행 파일의 커밋, 문항별 보조 모델과 재시도 횟수는 원본에 남아 있지 않습니다. 표의 state는 전사 검토 결과, status는 과제 판정입니다. 원본 로그가 있으면 `python3 artifacts/phase5.1/tests/score.py final current`로 음원 지문과 질문을 대조한 뒤 집계 명령에 `artifacts/phase5.1/evidence`를 인자로 추가해 표를 다시 생성합니다.
 
 [수량 표현 검사](artifacts/phase5.1/tests/quantities.py)는 별도입니다. 세 교정 경로에서 “discussed about twelve options” 등 근삿값 50건을 보존하고 “discussed about the plan” 등 4건을 교정합니다.
 

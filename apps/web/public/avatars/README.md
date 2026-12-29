@@ -10,6 +10,6 @@
 
 고양이 모델을 다시 만들려면 `apps/web`에서 `npm ci` 후 `node scripts/cat.mjs`를 실행하세요. 기존 `public/avatars/cat.vrm`을 교체합니다.
 
-[아바타와 영어 학습 자료의 출처 및 이용 조건](https://github.com/zohijin-k/SpeakUp/blob/main/THIRD_PARTY_NOTICES.md)
+[아바타와 영어 학습 자료의 출처 및 이용 조건](https://github.com/ijinzoh/SpeakUp/blob/main/THIRD_PARTY_NOTICES.md)
 
-출처 표기 예시 — [SpeakUp Cat](https://github.com/zohijin-k/SpeakUp/tree/main/apps/web/public/avatars) · SpeakUp · [VRM Public License 1.0](https://vrm.dev/licenses/1.0/)
+출처 표기 예시 — [SpeakUp Cat](https://github.com/ijinzoh/SpeakUp/tree/main/apps/web/public/avatars) · SpeakUp · [VRM Public License 1.0](https://vrm.dev/licenses/1.0/)
